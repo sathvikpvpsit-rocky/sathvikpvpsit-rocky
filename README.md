@@ -148,7 +148,7 @@ My long-term goal is to build a strong foundation in *Full-Stack Engineering, Al
 ## 📫 Connect With Me
 
 - **GitHub:** [sathvikpvpsit-rocky](https://github.com/sathvikpvpsit-rocky)
-- **Email:** satvikbbasited@gmail.com
+- **Email:** sathvikpvpsit@gmail.com
 
 ## ⭐ Quote
 
