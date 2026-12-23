@@ -1,109 +1,155 @@
-## Hi there 👋
+## 👋 Hi, I'm Bezawada Guna Sathvik
 
-<!--
-**sathvikpvpsit-rocky/sathvikpvpsit-rocky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...<h1 align="center">Hi there, I'm Bezawada Guna Sathvik (Sathvik) 👋</h1>
-<h3 align="center">4th-year B.Tech in Computer Science & Engineering (CSE) at Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT) | Full-Stack Developer & DSA Enthusiast</h3>
-
-<p align="center">
-  <kbd>📍 Vijayawada, Andhra Pradesh, India</kbd> •
-  <kbd>🎓 B.Tech CSE (PVPSIT)</kbd> •
-  <kbd>💻 Full-Stack Developer</kbd> •
-  <kbd>🧩 DSA Enthusiast</kbd> •
-  <kbd>🤖 AI & DevOps</kbd>
-</p>
-
-<p align="center">
-  <a href="mailto:sathvikpvpsit@gmail.com"><kbd>📧 sathvikpvpsit@gmail.com</kbd></a> •
-  <a href="https://github.com/sathvikpvpsit-rocky"><kbd>🐙 GitHub: @sathvikpvpsit-rocky</kbd></a>
-</p>
+🎓 *B.Tech in Computer Science and Engineering (CSE)* – Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT)
+📚 Currently in my *Fourth Year* (PVP 23 Regulations).
+💻 Interested in *Full-Stack Web Development, Data Structures & Algorithms, DevOps, Big Data Analytics, and AI/NLP*.
 
 ---
 
-### 👨‍💻 About Me
+# 🌟 About Me
 
-I'm **Bezawada Guna Sathvik (Sathvik)**, a passionate **4th-year B.Tech Computer Science & Engineering (CSE)** student at **Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT)**, based in **Vijayawada, Andhra Pradesh, India**.
+I am a Computer Science and Engineering student with a strong interest in Full-Stack Web Development, Data Structures & Algorithms, DevOps, Big Data Analytics, and Artificial Intelligence.
 
-- 💻 I love building **scalable full-stack web applications** with clean architecture and modern tooling.
-- 🧩 I actively sharpen my problem-solving skills through **Data Structures & Algorithms (DSA)** and **competitive programming** on **LeetCode** and **Codeforces**.
-- 🤖 I am deeply interested in **Artificial Intelligence, Generative & Agentic AI, NLP, and DevOps**.
+I am pursuing a *B.Tech in Computer Science and Engineering at Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT), Vijayawada*.
 
----
+My GitHub serves as a structured portfolio where I document full-stack web applications, competitive programming practice, coursework, experiments, and practical implementations throughout my engineering journey.
 
-### 🎓 Academic Journey
+I believe that *strong fundamentals, consistent practice, and proper documentation* are important for building meaningful technical skills.
 
-- **Degree:** B.Tech in Computer Science & Engineering (4th Year)
-- **Institution:** Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT), Vijayawada, Andhra Pradesh, India
-- **Core Areas & Electives:**
-  - Data Structures & Algorithms & Dynamic Programming
-  - DevOps & Cloud Deployment
-  - Big Data Analytics
-  - Natural Language Processing (NLP)
-  - Generative AI & Agentic AI
+## 🎓 Academic Journey
 
----
+| *Program* | *Status* |
+| ----- | ----- |
+| B.Tech in Computer Science and Engineering – PVPSIT | Fourth Year (Pursuing) |
 
-### 🛠️ Technical Skills
+## 🧩 Current Academic Focus
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | `Java (Java 21/24)` • `C++` • `JavaScript` • `TypeScript` • `SQL` |
-| **Frontend** | `React` • `HTML5` • `CSS3` |
-| **Backend & Databases** | `Node.js` • `Express` • `MongoDB` • `MySQL` |
-| **Tools & Cloud** | `Git` • `GitHub` • `VS Code` • `Docker` • `Eclipse IDE` • `Apache Tomcat` • `Postman` • `Vercel` • `Render` • `Railway` |
-| **Core Areas / Electives** | `Data Structures & Algorithms` • `Dynamic Programming` • `DevOps` • `Big Data Analytics` • `Natural Language Processing (NLP)` • `Generative AI & Agentic AI` |
+### 🎓 PVPSIT — B.Tech CSE
+- DevOps
+- Big Data Analytics
+- Natural Language Processing (NLP)
+- Full-Stack Web Application Development
+- Data Structures, Algorithms & Dynamic Programming (LeetCode / Codeforces)
 
----
+## 💻 Technical Skills
 
-### 🌱 Currently Learning
+| *Category* | *Skills* |
+| ----- | ----- |
+| Programming | Java (21/24), C++, JavaScript, TypeScript |
+| Web Development | React, Node.js, Express, HTML5, CSS3 |
+| Databases | MongoDB, MySQL |
+| DevOps & Deployment | Docker, Vercel, Render, Railway, Apache Tomcat |
+| AI & Analytics | Generative AI, Agentic AI, NLP, Big Data Analytics, Deep Learning |
+| Tools | Git, GitHub, VS Code, Eclipse IDE, Git Bash, Postman, GitHub Codespaces |
 
-- Mastering **Dynamic Programming**, graph algorithms, and advanced **DSA** on **LeetCode** & **Codeforces**
-- Exploring **Generative AI, Agentic AI workflows, and NLP**
-- Strengthening **DevOps** practices with **Docker**, CI/CD pipelines, and cloud deployments (**Vercel, Render, Railway**)
+## 🚀 Currently Learning
 
----
+- DevOps & Cloud Deployment Workflows
+- Big Data Analytics
+- Natural Language Processing (NLP)
+- Generative AI & Agentic AI
+- Advanced Data Structures & Dynamic Programming
+- LeetCode & Codeforces Problem Solving
+- Full-Stack System Design & Deployment
 
-### 🚀 Featured Projects
+## 🛠️ Projects & Practical Work
 
-- **[BLOOD-FSD-2](https://github.com/sathvikpvpsit-rocky/BLOOD-FSD-2)** — A full-stack blood campaign management platform designed to streamline donor coordination and campaign tracking.
-- **Research Nexus (`research-nexus-phi.vercel.app`)** — A modern web application deployed on Vercel (`https://research-nexus-phi.vercel.app`) built for collaborative research and discovery.
-- **[AI Portfolio](https://github.com/sathvikpvpsit-rocky/ai-portfolio)** — An interactive AI-powered portfolio showcasing projects, skills, and engineering work.
+I build and deploy full-stack web applications and AI-integrated tools to apply concepts learned through coursework and independent study.
 
----
+### Areas of Practice
+- 🌐 Full-Stack Web Applications (MERN Stack)
+- 💻 Competitive Programming & DSA (Java / C++)
+- 🤖 Generative AI & Agentic AI Projects
+- 🐳 DevOps, Docker & Cloud Deployment
+- 📊 Big Data & NLP Experiments
 
-### 🏆 Certifications & Achievements
+## 📚 Featured Projects & Repositories
 
-- **NPTEL** — Artificial Intelligence
-- **TCS CodeVita Season 14** — Round 1 Qualifier
-- **Infosys Springboard** — Java Programming Fundamentals & Deep Learning
-- **TCS iON** — Communication Skills
-- **Datathon 2026** — Cyber Sentinel Squad
-- **Internshala Student Partner (ISP)** — PVPSIT Campus Representative
-- **CodeAlpha** — Web Development Internship
+### 🌐 Full-Stack & AI Projects
+- 🩸 **BLOOD-FSD-2** – Full-stack blood campaign management application
+- 🔬 **Research Nexus** – Live web platform deployed on Vercel (`research-nexus-phi.vercel.app`)
+- 🤖 **AI Portfolio** – Personal portfolio showcasing AI & full-stack work
 
----
+### 💻 Competitive Programming & DSA
+- Daily LeetCode Challenges (Java & C++)
+- Codeforces Contests & TCS CodeVita Season 14
 
-### 💡 Learning Philosophy
+## 🏆 GitHub Highlights
 
-> *"Consistency beats intensity. Strong fundamentals in Data Structures, Algorithms, and System Design turn complex problems into clean, maintainable software."*
+- 📂 Structured Full-Stack & Academic Repositories
+- 💻 Consistent DSA & Competitive Programming Practice
+- 🚀 Live Cloud Deployments (Vercel, Render, Railway)
+- 🛠️ Practical End-User Web Applications
+- 📚 Continuous Skill Development
 
-I believe in **learning by building**—combining strong algorithmic thinking with hands-on full-stack engineering and continuous iteration.
+## 🏅 Certifications & Achievements
 
----
+- NPTEL Artificial Intelligence Certification
+- TCS CodeVita Season 14 — Round 1 Participant
+- Infosys Springboard — Java Programming Fundamentals & Deep Learning
+- TCS iON — Communication Skills
+- Datathon 2026 (KSP Datathon) — Team Cyber Sentinel Squad (Zoho Catalyst)
+- Internshala Student Partner — PVPSIT
+- CodeAlpha — Full-Stack Web Development Internship
 
-### 🎯 Long-Term Goal
+## 🔬 Areas of Interest
 
-- **Building scalable full-stack applications** that solve real-world problems with reliability and performance.
-- **Mastering DSA & competitive programming** (LeetCode & Codeforces) to tackle complex algorithmic challenges.
-- **Advancing in AI & DevOps**, bridging intelligent systems with production-grade cloud infrastructure.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full-Stack Web Engineering
+- Data Structures & Algorithms
+- DevOps & Cloud Infrastructure
+- Artificial Intelligence & Agentic Systems
+- Natural Language Processing (NLP)
+- Big Data Analytics
+
+## 📈 Learning Progress
+
+| *Area* | *Focus* |
+| ----- | ----- |
+| DSA & CP | Java & C++ problem solving on LeetCode and Codeforces |
+| Frontend | React, HTML5, CSS3, TypeScript |
+| Backend | Node.js, Express, REST APIs |
+| Databases | MongoDB, MySQL |
+| DevOps | Docker, Git, CI/CD, Vercel, Render, Railway |
+| AI / NLP | Generative AI, Agentic AI, Deep Learning, NLP |
+
+## 🛣️ Learning Roadmap
+
+### ✅ Completed
+- Java & C++ Programming Fundamentals
+- Full-Stack Web Development (MERN Stack)
+- NPTEL Artificial Intelligence Certification
+- Deep Learning Foundations
+
+### 📖 In Progress
+- DevOps & Containerization (Docker)
+- Big Data Analytics
+- Natural Language Processing (NLP)
+- Advanced Dynamic Programming & System Design
+- LeetCode & Codeforces Daily Practice
+
+### 🎯 Future Goals
+- Scalable Distributed Systems & Cloud Architecture
+- Production-Grade Agentic AI Applications
+- Open-Source Contributions
+- Software Engineering Roles & High-Impact Products
+
+## 🌟 Learning Philosophy
+
+*Consistency beats intensity.*
+*Understanding beats memorization.*
+*Documentation strengthens learning.*
+*Projects transform knowledge into skills.*
+*Every day is an opportunity to improve.*
+
+## 🎯 Long-Term Goal
+
+My long-term goal is to build a strong foundation in *Full-Stack Engineering, Algorithms, DevOps, and Artificial Intelligence* and create scalable, reliable software for real-world end users.
+
+## 📫 Connect With Me
+
+- **GitHub:** [sathvikpvpsit-rocky](https://github.com/sathvikpvpsit-rocky)
+- **Email:** satvikbbasited@gmail.com
+
+## ⭐ Quote
+
+*"Learning • Building • Documenting • Improving Every Day."*
